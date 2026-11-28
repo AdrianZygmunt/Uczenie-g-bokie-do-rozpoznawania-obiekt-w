@@ -48,7 +48,7 @@ Wykorzystane narzędzia: Python, PyTorch, torchvision, PIL, matplotlib. Obliczen
 
 **Pomiar czasu.** Urządzenie: cuda; rozmiar paczki: 1; zakres: sam `forward` (`torch.inference_mode`, tryb `eval`) na wcześniej przygotowanych tensorach, bez wczytywania i preprocessingu. Rozgrzewka: 10 przebiegów, następnie 5 powtórzeń przejścia przez cały zbiór; podano medianę czasu na obraz [ms/obraz]. Przed i po mierzonych przebiegach wywoływano `torch.cuda.synchronize()`.
 
-Kod: 
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-do-rozpoznawania-obiekt-w/tree/main/L7
 
 ## 3. Wyniki
 
