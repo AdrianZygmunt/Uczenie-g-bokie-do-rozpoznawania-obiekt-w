@@ -26,7 +26,7 @@ Wykorzystane narzędzia: Python, PyTorch, torchvision, matplotlib. Obliczenia wy
 
 **Konfiguracja treningu (identyczna dla wszystkich modeli).** 10 epok, `batch_size = 128`, optymalizator Adam, `lr = 1e-3`, funkcja straty: entropia krzyżowa, ziarno losowania 42 (to samo ziarno inicjalizacji i tasowania). Podział danych: oficjalny podział FashionMNIST na zbiór treningowy i testowy, wspólny dla wszystkich wariantów. W każdej epoce zapisywano średnią stratę treningową, trafność treningową i trafność testową.
 
-Kod: 
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-do-rozpoznawania-obiekt-w/tree/main/L8
 
 ## 3. Wyniki
 
