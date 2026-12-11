@@ -19,7 +19,7 @@ Narzędzia: Python, PyTorch, torchvision, OpenCV, pandas, matplotlib, Google Col
 
 **Pomiar czasu.** Po wczytaniu wag i rozgrzewce zegar obejmuje odczyt, preprocessing, inferencję, nanoszenie etykiet i zapis pliku. Sprawdzono N = 1, 2, 4 i 8 (między wywołaniami pokazywana jest ostatnia predykcja; odczyt i zapis dotyczą wszystkich klatek), po 3 przebiegi, mediana czasu.
 
-Kod: 
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-do-rozpoznawania-obiekt-w/tree/main/L9
 
 ## 3. Wyniki
 
